@@ -7,4 +7,4 @@
 ### Avoiding common problems guide
 
 [https://www.ncbi.nlm.nih.gov/pubmed/29802130](https://www.ncbi.nlm.nih.gov/pubmed/29802130)
-- 10 pit falls to avoid when working with this data
+- 10 issues to consider when working with the data
